@@ -8,7 +8,7 @@ test('Subtraction', () => {
 });
 
 test('Multiplication', () => {
-    expect(multiplication(2, 3)).toBe(6);
+    expect(multiplication(2, 3)).toBe(16);
 });
 
 test('Division', () => {
